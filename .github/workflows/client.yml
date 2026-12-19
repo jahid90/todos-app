@@ -32,8 +32,8 @@ jobs:
         uses: actions/setup-node@v3
         with:
           node-version: ${{ matrix.node-version }}
-      - run: npm i -g pnpm
+      - run: npm i -g pnpm@7
       - run: pnpm install --frozen-lockfile
       - run: pnpm run build --if-present
         working-directory: client
-      - run: pnpm test
+      - run: pnpm test -- --watchAll=false
