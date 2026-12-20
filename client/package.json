@@ -22,7 +22,7 @@
         "@testing-library/jest-dom": "5.17.0",
         "@testing-library/react": "13.4.0",
         "@testing-library/user-event": "14.6.15",
-        "autoprefixer": "10.4.14",
+        "autoprefixer": "10.7.1",
         "eslint": "8.36.0",
         "eslint-plugin-react": "7.37.5",
         "postcss": "8.5.35",
