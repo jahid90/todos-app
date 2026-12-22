@@ -33,3 +33,7 @@ java.sourceCompatibility = JavaVersion.VERSION_11
 tasks.withType(JavaCompile) {
     options.encoding = 'UTF-8'
 }
+
+tasks.named('test') {
+    useJUnitPlatform()
+}
