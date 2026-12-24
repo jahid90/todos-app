@@ -19,22 +19,22 @@ specifiers:
   event-emitter3: 1.0.4
   postcss: 8.5.35
   prop-types: 15.8.1
-  react: 18.3.1
-  react-dom: 18.3.1
+  react: 19.3.1
+  react-dom: 19.3.1
   react-scripts: 5.0.1
   typescript: 4.9.5
   uuid: 9.0.0
 
 dependencies:
-  '@material-ui/core': 4.12.4_nnrd3gsncyragczmpvfhocinkq
-  '@material-ui/icons': 4.11.3_bfmhyurgdtqdv22c5tgckwdeye
-  '@material-ui/lab': 4.0.0-alpha.61_bfmhyurgdtqdv22c5tgckwdeye
-  '@material-ui/system': 4.12.2_nnrd3gsncyragczmpvfhocinkq
+  '@material-ui/core': 4.12.4_f2n36xlxc25aoyqwd2vti3toze
+  '@material-ui/icons': 4.11.3_3ok2mflglgegeasb6g2kpudcjm
+  '@material-ui/lab': 4.0.0-alpha.61_3ok2mflglgegeasb6g2kpudcjm
+  '@material-ui/system': 4.12.2_f2n36xlxc25aoyqwd2vti3toze
   axios: 0.36.0
   event-emitter3: 1.0.4
   prop-types: 15.8.1
-  react: 18.3.1
-  react-dom: 18.3.1_react@18.3.1
+  react: 19.3.1
+  react-dom: 19.3.1_react@19.3.1
   uuid: 9.0.0
 
 devDependencies:
@@ -43,13 +43,13 @@ devDependencies:
   '@babel/plugin-transform-react-jsx': 7.29.17_@babel+core@7.21.3
   '@testing-library/dom': 8.20.1
   '@testing-library/jest-dom': 5.17.0
-  '@testing-library/react': 13.4.0_nnrd3gsncyragczmpvfhocinkq
+  '@testing-library/react': 13.4.0_f2n36xlxc25aoyqwd2vti3toze
   '@testing-library/user-event': 14.6.15_szfc7t2zqsdonxwckqxkjn2the
   autoprefixer: 10.7.1_postcss@8.5.35
   eslint: 8.36.0
   eslint-plugin-react: 7.37.5_eslint@8.36.0
   postcss: 8.5.35
-  react-scripts: 5.0.1_hxnaejhpkf7spslep6ntq5txbm
+  react-scripts: 5.0.1_fvt3uunso7g5tda5mjtwosuic4
   typescript: 4.9.5
 
 packages:
@@ -1942,7 +1942,7 @@ packages:
       '@jridgewell/sourcemap-codec': 1.4.14
     dev: true
 
-  /@material-ui/core/4.12.4_nnrd3gsncyragczmpvfhocinkq:
+  /@material-ui/core/4.12.4_f2n36xlxc25aoyqwd2vti3toze:
     resolution: {integrity: sha512-tr7xekNlM9LjA6pagJmL8QCgZXaubWUwkJnoYcMKd4gw/t4XiyvnTkjdGrUVicyB2BsdaAv1tvow45bPM4sSwQ==}
     engines: {node: '>=8.0.0'}
     peerDependencies:
@@ -1954,22 +1954,22 @@ packages:
         optional: true
     dependencies:
       '@babel/runtime': 7.17.2
-      '@material-ui/styles': 4.11.5_nnrd3gsncyragczmpvfhocinkq
-      '@material-ui/system': 4.12.2_nnrd3gsncyragczmpvfhocinkq
+      '@material-ui/styles': 4.11.5_f2n36xlxc25aoyqwd2vti3toze
+      '@material-ui/system': 4.12.2_f2n36xlxc25aoyqwd2vti3toze
       '@material-ui/types': 5.1.0
-      '@material-ui/utils': 4.11.3_nnrd3gsncyragczmpvfhocinkq
+      '@material-ui/utils': 4.11.3_f2n36xlxc25aoyqwd2vti3toze
       '@types/react-transition-group': 4.4.4
       clsx: 1.1.1
       hoist-non-react-statics: 3.3.2
       popper.js: 1.16.1-lts
       prop-types: 15.8.1
-      react: 18.3.1
-      react-dom: 18.3.1_react@18.3.1
+      react: 19.3.1
+      react-dom: 19.3.1_react@19.3.1
       react-is: 17.0.2
-      react-transition-group: 4.4.2_nnrd3gsncyragczmpvfhocinkq
+      react-transition-group: 4.4.2_f2n36xlxc25aoyqwd2vti3toze
     dev: false
 
-  /@material-ui/icons/4.11.3_bfmhyurgdtqdv22c5tgckwdeye:
+  /@material-ui/icons/4.11.3_3ok2mflglgegeasb6g2kpudcjm:
     resolution: {integrity: sha512-IKHlyx6LDh8n19vzwH5RtHIOHl9Tu90aAAxcbWME6kp4dmvODM3UvOHJeMIDzUbd4muuJKHmlNoBN+mDY4XkBA==}
     engines: {node: '>=8.0.0'}
     peerDependencies:
@@ -1982,12 +1982,12 @@ packages:
         optional: true
     dependencies:
       '@babel/runtime': 7.17.2
-      '@material-ui/core': 4.12.4_nnrd3gsncyragczmpvfhocinkq
-      react: 18.3.1
-      react-dom: 18.3.1_react@18.3.1
+      '@material-ui/core': 4.12.4_f2n36xlxc25aoyqwd2vti3toze
+      react: 19.3.1
+      react-dom: 19.3.1_react@19.3.1
     dev: false
 
-  /@material-ui/lab/4.0.0-alpha.61_bfmhyurgdtqdv22c5tgckwdeye:
+  /@material-ui/lab/4.0.0-alpha.61_3ok2mflglgegeasb6g2kpudcjm:
     resolution: {integrity: sha512-rSzm+XKiNUjKegj8bzt5+pygZeckNLOr+IjykH8sYdVk7dE9y2ZuUSofiMV2bJk3qU+JHwexmw+q0RyNZB9ugg==}
     engines: {node: '>=8.0.0'}
     peerDependencies:
@@ -2000,16 +2000,16 @@ packages:
         optional: true
     dependencies:
       '@babel/runtime': 7.17.2
-      '@material-ui/core': 4.12.4_nnrd3gsncyragczmpvfhocinkq
-      '@material-ui/utils': 4.11.3_nnrd3gsncyragczmpvfhocinkq
+      '@material-ui/core': 4.12.4_f2n36xlxc25aoyqwd2vti3toze
+      '@material-ui/utils': 4.11.3_f2n36xlxc25aoyqwd2vti3toze
       clsx: 1.1.1
       prop-types: 15.8.1
-      react: 18.3.1
-      react-dom: 18.3.1_react@18.3.1
+      react: 19.3.1
+      react-dom: 19.3.1_react@19.3.1
       react-is: 17.0.2
     dev: false
 
-  /@material-ui/styles/4.11.5_nnrd3gsncyragczmpvfhocinkq:
+  /@material-ui/styles/4.11.5_f2n36xlxc25aoyqwd2vti3toze:
     resolution: {integrity: sha512-o/41ot5JJiUsIETME9wVLAJrmIWL3j0R0Bj2kCOLbSfqEkKf0fmaPt+5vtblUh5eXr2S+J/8J3DaCb10+CzPGA==}
     engines: {node: '>=8.0.0'}
     peerDependencies:
@@ -2023,7 +2023,7 @@ packages:
       '@babel/runtime': 7.17.2
       '@emotion/hash': 0.8.0
       '@material-ui/types': 5.1.0
-      '@material-ui/utils': 4.11.3_nnrd3gsncyragczmpvfhocinkq
+      '@material-ui/utils': 4.11.3_f2n36xlxc25aoyqwd2vti3toze
       clsx: 1.1.1
       csstype: 2.6.19
       hoist-non-react-statics: 3.3.2
@@ -2036,11 +2036,11 @@ packages:
       jss-plugin-rule-value-function: 10.9.0
       jss-plugin-vendor-prefixer: 10.9.0
       prop-types: 15.8.1
-      react: 18.3.1
-      react-dom: 18.3.1_react@18.3.1
+      react: 19.3.1
+      react-dom: 19.3.1_react@19.3.1
     dev: false
 
-  /@material-ui/system/4.12.2_nnrd3gsncyragczmpvfhocinkq:
+  /@material-ui/system/4.12.2_f2n36xlxc25aoyqwd2vti3toze:
     resolution: {integrity: sha512-6CSKu2MtmiJgcCGf6nBQpM8fLkuB9F55EKfbdTC80NND5wpTmKzwdhLYLH3zL4cLlK0gVaaltW7/wMuyTnN0Lw==}
     engines: {node: '>=8.0.0'}
     peerDependencies:
@@ -2052,11 +2052,11 @@ packages:
         optional: true
     dependencies:
       '@babel/runtime': 7.17.2
-      '@material-ui/utils': 4.11.3_nnrd3gsncyragczmpvfhocinkq
+      '@material-ui/utils': 4.11.3_f2n36xlxc25aoyqwd2vti3toze
       csstype: 2.6.19
       prop-types: 15.8.1
-      react: 18.3.1
-      react-dom: 18.3.1_react@18.3.1
+      react: 19.3.1
+      react-dom: 19.3.1_react@19.3.1
     dev: false
 
   /@material-ui/types/5.1.0:
@@ -2068,7 +2068,7 @@ packages:
         optional: true
     dev: false
 
-  /@material-ui/utils/4.11.3_nnrd3gsncyragczmpvfhocinkq:
+  /@material-ui/utils/4.11.3_f2n36xlxc25aoyqwd2vti3toze:
     resolution: {integrity: sha512-ZuQPV4rBK/V1j2dIkSSEcH5uT6AaHuKWFfotADHsC0wVL1NLd2WkFCm4ZZbX33iO4ydl6V0GPngKm8HZQ2oujg==}
     engines: {node: '>=8.0.0'}
     peerDependencies:
@@ -2077,8 +2077,8 @@ packages:
     dependencies:
       '@babel/runtime': 7.17.2
       prop-types: 15.8.1
-      react: 18.3.1
-      react-dom: 18.3.1_react@18.3.1
+      react: 19.3.1
+      react-dom: 19.3.1_react@19.3.1
       react-is: 17.0.2
     dev: false
 
@@ -2360,7 +2360,7 @@ packages:
       redent: 3.0.0
     dev: true
 
-  /@testing-library/react/13.4.0_nnrd3gsncyragczmpvfhocinkq:
+  /@testing-library/react/13.4.0_f2n36xlxc25aoyqwd2vti3toze:
     resolution: {integrity: sha512-sXOGON+WNTh3MLE9rve97ftaZukN3oNf2KjDy7YTx6hcTO2uuLHuCGynMDhFwGw/jYf4OJ2Qk0i4i79qMNNkyw==}
     engines: {node: '>=12'}
     peerDependencies:
@@ -2370,8 +2370,8 @@ packages:
       '@babel/runtime': 7.17.2
       '@testing-library/dom': 8.20.1
       '@types/react-dom': 18.0.3
-      react: 18.3.1
-      react-dom: 18.3.1_react@18.3.1
+      react: 19.3.1
+      react-dom: 19.3.1_react@19.3.1
     dev: true
 
   /@testing-library/user-event/14.6.15_szfc7t2zqsdonxwckqxkjn2the:
@@ -8967,14 +8967,13 @@ packages:
       - vue-template-compiler
     dev: true
 
-  /react-dom/18.3.1_react@18.3.1:
-    resolution: {integrity: sha512-5m4nQKp+rZRb09LNH59GM4BxTh9251/ylbKIbpe7TpGxfJ+9kv6BLkLBXIjjspbgbnIBNqlI23tRnTWT0snUIw==}
+  /react-dom/19.3.1_react@19.3.1:
+    resolution: {integrity: sha512-Y0bARz53lhEC1NMCASs0/j+faB/zqt3R8hpvg1e8+61ZVJ4UL0UdC4cBbXfZMcIuhrfgeILTLe+ZeBCavQPtKQ==}
     peerDependencies:
-      react: ^18.3.1
+      react: ^19.3.1
     dependencies:
-      loose-envify: 1.4.0
-      react: 18.3.1
-      scheduler: 0.23.2
+      react: 19.3.1
+      scheduler: 0.28.0
 
   /react-error-overlay/6.0.11:
     resolution: {integrity: sha512-/6UZ2qgEyH2aqzYZgQPxEnz33NJ2gNsnHA2o5+o4wW9bLM/JYQitNP9xPhsXwC08hMMovfGe/8retsdDsczPRg==}
@@ -8991,7 +8990,7 @@ packages:
     engines: {node: '>=0.10.0'}
     dev: true
 
-  /react-scripts/5.0.1_hxnaejhpkf7spslep6ntq5txbm:
+  /react-scripts/5.0.1_fvt3uunso7g5tda5mjtwosuic4:
     resolution: {integrity: sha512-8VAmEm/ZAwQzJ+GOMLbBsTdDKOpuZh7RPs0UymvBR2vRk4iZWCskjbFnxqjrzoIvlNNRZ3QJFx6/qDSi6zSnaQ==}
     engines: {node: '>=14.0.0'}
     hasBin: true
@@ -9035,7 +9034,7 @@ packages:
       postcss-normalize: 10.0.1_jt3eestz53lgmioicqgetxglia
       postcss-preset-env: 7.4.1_postcss@8.5.35
       prompts: 2.4.2
-      react: 18.3.1
+      react: 19.3.1
       react-app-polyfill: 3.0.0
       react-dev-utils: 12.0.1_3shphci3zhl7iwu4j7sjo7nj54
       react-refresh: 0.11.0
@@ -9089,7 +9088,7 @@ packages:
       - webpack-plugin-serve
     dev: true
 
-  /react-transition-group/4.4.2_nnrd3gsncyragczmpvfhocinkq:
+  /react-transition-group/4.4.2_f2n36xlxc25aoyqwd2vti3toze:
     resolution: {integrity: sha512-/RNYfRAMlZwDSr6z4zNKV6xu53/e2BuaBbGhbyYIXTrmgu/bGHzmqOs7mJSJBHy9Ud+ApHx3QjrkKSp1pxvlFg==}
     peerDependencies:
       react: '>=16.6.0'
@@ -9099,15 +9098,13 @@ packages:
       dom-helpers: 5.2.1
       loose-envify: 1.4.0
       prop-types: 15.8.1
-      react: 18.3.1
-      react-dom: 18.3.1_react@18.3.1
+      react: 19.3.1
+      react-dom: 19.3.1_react@19.3.1
     dev: false
 
-  /react/18.3.1:
-    resolution: {integrity: sha512-wS+hAgJShR0KhEvPJArfuPVN1+Hz1t0Y6n5jLrGQbkb4urgPE/0Rve+1kMB1v/oWgHgm4WIcV+i7F2pTVj+2iQ==}
+  /react/19.3.1:
+    resolution: {integrity: sha512-QNhWdt7nrgVWWQG58QuGsAR3jv3Hbe4mb4vz7w2csnHavciZJgda1CPNaldF6eVxv90ud3jUXpKlHL69gO38yw==}
     engines: {node: '>=0.10.0'}
-    dependencies:
-      loose-envify: 1.4.0
 
   /readable-stream/2.3.7:
     resolution: {integrity: sha512-Ebho8K4jIbHAxnuxi7o42OrZgF/ZTNcsZj6nRKyUmkhLFq8CHItp/fy6hQZuZmP/n3yZ9VBUbp4zz/mX8hmYPw==}
@@ -9452,10 +9449,8 @@ packages:
       xmlchars: 2.2.0
     dev: true
 
-  /scheduler/0.23.2:
-    resolution: {integrity: sha512-UOShsPwz7NrMUqhR6t0hWjFduvOzbtv7toDH1/hIrfRNIDBnnBWd0CwJTGvTpngVlmwGCdP9/Zl/tVrDqcuYzQ==}
-    dependencies:
-      loose-envify: 1.4.0
+  /scheduler/0.28.0:
+    resolution: {integrity: sha512-juorfCmIkIw8tT+p5BXSm6PJjQF/ycEYmKyzURCIt/RaZIhL+PulbQ9Yu2z1HdOJDdqDTlxA1+xKBmHXJsczAw==}
 
   /schema-utils/2.7.0:
     resolution: {integrity: sha512-0ilKFI6QQF5nxDZLFn2dMjvc4hjg/Wkg7rHd3jK6/A4a1Hl9VFdQWvgB1UMGoU94pad1P/8N7fMcEnLnSiju8A==}
