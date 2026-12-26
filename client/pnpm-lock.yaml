@@ -5,9 +5,9 @@ specifiers:
   '@babel/plugin-syntax-flow': 7.29.17
   '@babel/plugin-transform-react-jsx': 7.29.17
   '@material-ui/core': 4.12.4
-  '@material-ui/icons': 4.11.3
   '@material-ui/lab': 4.0.0-alpha.61
   '@material-ui/system': 4.12.2
+  '@mui/icons-material': 5.0.0
   '@testing-library/dom': 8.20.1
   '@testing-library/jest-dom': 5.17.0
   '@testing-library/react': 13.4.0
@@ -27,9 +27,9 @@ specifiers:
 
 dependencies:
   '@material-ui/core': 4.12.4_nnrd3gsncyragczmpvfhocinkq
-  '@material-ui/icons': 4.11.3_bfmhyurgdtqdv22c5tgckwdeye
   '@material-ui/lab': 4.0.0-alpha.61_bfmhyurgdtqdv22c5tgckwdeye
   '@material-ui/system': 4.12.2_nnrd3gsncyragczmpvfhocinkq
+  '@mui/icons-material': 5.0.0_react@18.3.1
   axios: 1.23.0
   event-emitter3: 1.0.4
   prop-types: 15.8.1
@@ -1969,24 +1969,6 @@ packages:
       react-transition-group: 4.4.2_nnrd3gsncyragczmpvfhocinkq
     dev: false
 
-  /@material-ui/icons/4.11.3_bfmhyurgdtqdv22c5tgckwdeye:
-    resolution: {integrity: sha512-IKHlyx6LDh8n19vzwH5RtHIOHl9Tu90aAAxcbWME6kp4dmvODM3UvOHJeMIDzUbd4muuJKHmlNoBN+mDY4XkBA==}
-    engines: {node: '>=8.0.0'}
-    peerDependencies:
-      '@material-ui/core': ^4.0.0
-      '@types/react': ^16.8.6 || ^17.0.0
-      react: ^16.8.0 || ^17.0.0
-      react-dom: ^16.8.0 || ^17.0.0
-    peerDependenciesMeta:
-      '@types/react':
-        optional: true
-    dependencies:
-      '@babel/runtime': 7.17.2
-      '@material-ui/core': 4.12.4_nnrd3gsncyragczmpvfhocinkq
-      react: 18.3.1
-      react-dom: 18.3.1_react@18.3.1
-    dev: false
-
   /@material-ui/lab/4.0.0-alpha.61_bfmhyurgdtqdv22c5tgckwdeye:
     resolution: {integrity: sha512-rSzm+XKiNUjKegj8bzt5+pygZeckNLOr+IjykH8sYdVk7dE9y2ZuUSofiMV2bJk3qU+JHwexmw+q0RyNZB9ugg==}
     engines: {node: '>=8.0.0'}
@@ -2080,6 +2062,21 @@ packages:
       react: 18.3.1
       react-dom: 18.3.1_react@18.3.1
       react-is: 17.0.2
+    dev: false
+
+  /@mui/icons-material/5.0.0_react@18.3.1:
+    resolution: {integrity: sha512-Vl5pMIdD1MC+LVBEKDQkWeoU/0mdxx/WLBuTVo5y2yzOzEp8gcwkegtiUyN1gubiXcqzNNZQNvJ6/YSdFRr84Q==}
+    engines: {node: '>=12.0.0'}
+    peerDependencies:
+      '@mui/material': ^5.0.0-rc.0
+      '@types/react': ^16.8.6 || ^17.0.0
+      react: ^17.0.2
+    peerDependenciesMeta:
+      '@types/react':
+        optional: true
+    dependencies:
+      '@babel/runtime': 7.17.2
+      react: 18.3.1
     dev: false
 
   /@nodelib/fs.scandir/2.1.5:
