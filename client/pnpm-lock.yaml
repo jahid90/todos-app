@@ -10,7 +10,7 @@ specifiers:
   '@material-ui/core': 4.12.4
   '@material-ui/icons': 4.11.3
   '@material-ui/lab': 4.0.0-alpha.61
-  '@mui/system': 5.0.0
+  '@mui/system': 5.18.0
   '@testing-library/dom': 8.20.1
   '@testing-library/jest-dom': 5.17.0
   '@testing-library/react': 13.4.0
@@ -32,7 +32,7 @@ dependencies:
   '@material-ui/core': 4.12.4_nnrd3gsncyragczmpvfhocinkq
   '@material-ui/icons': 4.11.3_bfmhyurgdtqdv22c5tgckwdeye
   '@material-ui/lab': 4.0.0-alpha.61_bfmhyurgdtqdv22c5tgckwdeye
-  '@mui/system': 5.0.0_react@18.3.1
+  '@mui/system': 5.18.0_react@18.3.1
   axios: 1.23.0
   event-emitter3: 1.0.4
   prop-types: 15.8.1
@@ -1414,7 +1414,6 @@ packages:
   /@babel/runtime/7.29.20:
     resolution: {integrity: sha512-Q7uQeXR2XfuvErVZpkPQR71QDIuQ7jNCDgERD8JWLWyREcNj3MGHnt8DMstJPlCnwx5SwNcDsg7ZB/5GqcW+LQ==}
     engines: {node: '>=6.9.0'}
-    dev: false
 
   /@babel/template/7.29.17:
     resolution: {integrity: sha512-D4nOLKOzIBwn7/Z78h3UPEwzFObmPVTukBJ9+63BijgMVeLj6mQ77FJb6YCZ4QBo6VjAk/yj4QnpKusTcBy6vA==}
@@ -1959,7 +1958,7 @@ packages:
       '@types/react':
         optional: true
     dependencies:
-      '@babel/runtime': 7.17.2
+      '@babel/runtime': 7.29.20
       '@emotion/hash': 0.8.0
       '@material-ui/types': 5.1.0
       '@material-ui/utils': 4.11.3_nnrd3gsncyragczmpvfhocinkq
@@ -1990,7 +1989,7 @@ packages:
       '@types/react':
         optional: true
     dependencies:
-      '@babel/runtime': 7.17.2
+      '@babel/runtime': 7.29.20
       '@material-ui/utils': 4.11.3_nnrd3gsncyragczmpvfhocinkq
       csstype: 2.6.19
       prop-types: 15.8.1
@@ -2014,7 +2013,7 @@ packages:
       react: ^16.8.0 || ^17.0.0
       react-dom: ^16.8.0 || ^17.0.0
     dependencies:
-      '@babel/runtime': 7.17.2
+      '@babel/runtime': 7.29.20
       prop-types: 15.8.1
       react: 18.3.1
       react-dom: 18.3.1_react@18.3.1
@@ -2058,14 +2057,14 @@ packages:
       react: 18.3.1
     dev: false
 
-  /@mui/system/5.0.0_react@18.3.1:
-    resolution: {integrity: sha512-CT5HLbQjzPZLMl5EjqY++lVuKVQKGbRNKQtOTpM2ABta6QQSTj/vARbIPYSZnwpDGUyGyzBZp2xfI3X3UNyVOg==}
+  /@mui/system/5.18.0_react@18.3.1:
+    resolution: {integrity: sha512-ojZGVcRWqWhu557cdO3pWHloIGJdzVtxs3rk0F9L+x55LsUjcMUVkEhiF7E4TMxZoF9MmIHGGs0ZX3FDLAf0Xw==}
     engines: {node: '>=12.0.0'}
     peerDependencies:
-      '@emotion/react': ^11.4.1
+      '@emotion/react': ^11.5.0
       '@emotion/styled': ^11.3.0
-      '@types/react': ^16.8.6 || ^17.0.0
-      react: ^17.0.2
+      '@types/react': ^17.0.0 || ^18.0.0 || ^19.0.0
+      react: ^17.0.0 || ^18.0.0 || ^19.0.0
     peerDependenciesMeta:
       '@emotion/react':
         optional: true
@@ -2074,13 +2073,13 @@ packages:
       '@types/react':
         optional: true
     dependencies:
-      '@babel/runtime': 7.17.2
+      '@babel/runtime': 7.29.20
       '@mui/private-theming': 5.17.1_react@18.3.1
       '@mui/styled-engine': 5.18.0_react@18.3.1
-      '@mui/types': 7.4.12
+      '@mui/types': 7.2.24
       '@mui/utils': 5.17.1_react@18.3.1
-      clsx: 1.1.1
-      csstype: 3.0.10
+      clsx: 2.1.1
+      csstype: 3.2.4
       prop-types: 15.8.1
       react: 18.3.1
     dev: false
@@ -2092,17 +2091,6 @@ packages:
     peerDependenciesMeta:
       '@types/react':
         optional: true
-    dev: false
-
-  /@mui/types/7.4.12:
-    resolution: {integrity: sha512-iKNAF2u9PzSIj40CjvKJWxFXJo122jXVdrmdh0hMYd+FR+NuJMkr/L88XwWLCRiJ5P1j+uyac25+Kp6YC4hu6w==}
-    peerDependencies:
-      '@types/react': ^17.0.0 || ^18.0.0 || ^19.0.0
-    peerDependenciesMeta:
-      '@types/react':
-        optional: true
-    dependencies:
-      '@babel/runtime': 7.29.20
     dev: false
 
   /@mui/utils/5.17.1_react@18.3.1:
@@ -2600,10 +2588,6 @@ packages:
 
   /@types/prop-types/15.7.15:
     resolution: {integrity: sha512-F6bEyamV9jKGAFBEmlQnesRPGOQqS2+Uwi0Em15xenOxHaf2hv6L8YCVn3rPdPJOiJfPiCnLIRyvwVaqMY3MIw==}
-    dev: false
-
-  /@types/prop-types/15.7.4:
-    resolution: {integrity: sha512-rZ5drC/jWjrArrS8BR6SIr4cWpW09RNTYt9AMZo3Jwwif+iacXAqgVjm0B0Bv/S1jhDXKHqRVNCbACkJ89RAnQ==}
 
   /@types/q/1.5.5:
     resolution: {integrity: sha512-L28j2FcJfSZOnL1WBjDYp2vUHCeIFlyYI/53EwD/rKUBQ7MtUUfbQWiyKJGpcnv4/WgrhWsFKrcPstcAt/J0tQ==}
@@ -2632,9 +2616,9 @@ packages:
   /@types/react/17.0.39:
     resolution: {integrity: sha512-UVavlfAxDd/AgAacMa60Azl7ygyQNRwC/DsHZmKgNvPmRR5p70AJ5Q9EAmL2NWOJmeV+vVUI4IAP7GZrN8h8Ug==}
     dependencies:
-      '@types/prop-types': 15.7.4
+      '@types/prop-types': 15.7.15
       '@types/scheduler': 0.16.2
-      csstype: 3.0.10
+      csstype: 3.2.4
 
   /@types/resolve/1.17.1:
     resolution: {integrity: sha512-yy7HuzQhj0dhGpD8RLXSZWEkLsV9ibvxvi6EiJ3bkqLAO1RGo0WbkWQiwpRlSFymTJRz0d3k5LM3kkx8ArDbLw==}
@@ -3341,7 +3325,7 @@ packages:
     resolution: {integrity: sha512-o/HelwhuKpTj/frsOsbNLNgnNGVIFsVP/SW2BSF14gVl7kAfMOJ6/8wUAUvG1R1NHKrfG+2sHZTu0yauT1qBrA==}
     engines: {node: '>=6.0'}
     dependencies:
-      '@babel/runtime': 7.17.2
+      '@babel/runtime': 7.29.20
       '@babel/runtime-corejs3': 7.17.2
     dev: true
 
@@ -3597,7 +3581,7 @@ packages:
     resolution: {integrity: sha512-Cg7TFGpIr01vOQNODXOOaGz2NpCU5gl8x1qJFbb6hbZxR7XrcE2vtbAsTAbJ7/xwJtUuJEw8K8Zr/AE0LHlesg==}
     engines: {node: '>=10', npm: '>=6'}
     dependencies:
-      '@babel/runtime': 7.17.2
+      '@babel/runtime': 7.29.20
       cosmiconfig: 7.0.1
       resolve: 1.22.0
     dev: true
@@ -3698,7 +3682,7 @@ packages:
       '@babel/preset-env': 7.16.11_@babel+core@7.29.21
       '@babel/preset-react': 7.16.7_@babel+core@7.29.21
       '@babel/preset-typescript': 7.16.7_@babel+core@7.29.21
-      '@babel/runtime': 7.17.2
+      '@babel/runtime': 7.29.20
       babel-plugin-macros: 3.1.0
       babel-plugin-transform-react-remove-prop-types: 0.4.24
     transitivePeerDependencies:
@@ -4355,7 +4339,7 @@ packages:
   /css-vendor/2.0.8:
     resolution: {integrity: sha512-x9Aq0XTInxrkuFeHKbYC7zWY8ai7qJ04Kxd9MnvbC1uO5DagxoHQjm4JvG+vCdXOoFtCjbL2XSZfxmoYa9uQVQ==}
     dependencies:
-      '@babel/runtime': 7.17.2
+      '@babel/runtime': 7.29.20
       is-in-browser: 1.1.3
     dev: false
 
@@ -4468,12 +4452,8 @@ packages:
     resolution: {integrity: sha512-ZVxXaNy28/k3kJg0Fou5MiYpp88j7H9hLZp8PDC3jV0WFjfH5E9xHb56L0W59cPbKbcHXeP4qyT8PrHp8t6LcQ==}
     dev: false
 
-  /csstype/3.0.10:
-    resolution: {integrity: sha512-2u44ZG2OcNUO9HDp/Jl8C07x6pU/eTR3ncV91SiK3dhG9TWvRVsCoJw14Ckx5DgWkzGA3waZWO3d7pgqpUI/XA==}
-
   /csstype/3.2.4:
     resolution: {integrity: sha512-PoKaoPzQapnEoqUSnHx1u6W6ku8CVEgKsnpmmzU3m1nwkidpPBQ8V/Zq2+bWNrsOKoKLwTGdbx6xF7BXP1zLVQ==}
-    dev: false
 
   /damerau-levenshtein/1.0.8:
     resolution: {integrity: sha512-sdQSFB7+llfUcQHUQO3+B8ERRj0Oa4w9POWMI/puGtuf7gFywGmkaLCElnudfTiKZV+NvHqL0ifzdrI8Ro7ESA==}
@@ -4755,8 +4735,8 @@ packages:
   /dom-helpers/5.2.1:
     resolution: {integrity: sha512-nRCa7CK3VTrM2NmGkIy4cbK7IZlgBE/PYMn55rrXefr5xXDP0LdtfPnblFDoVdcAfslJ7or6iqAUnx0CCGIWQA==}
     dependencies:
-      '@babel/runtime': 7.17.2
-      csstype: 3.0.10
+      '@babel/runtime': 7.29.20
+      csstype: 3.2.4
     dev: false
 
   /dom-serializer/0.2.2:
@@ -5283,7 +5263,7 @@ packages:
     peerDependencies:
       eslint: ^3 || ^4 || ^5 || ^6 || ^7 || ^8
     dependencies:
-      '@babel/runtime': 7.17.2
+      '@babel/runtime': 7.29.20
       aria-query: 4.2.2
       array-includes: 3.1.6
       ast-types-flow: 0.0.7
@@ -7444,7 +7424,7 @@ packages:
   /jss-plugin-camel-case/10.9.0:
     resolution: {integrity: sha512-UH6uPpnDk413/r/2Olmw4+y54yEF2lRIV8XIZyuYpgPYTITLlPOsq6XB9qeqv+75SQSg3KLocq5jUBXW8qWWww==}
     dependencies:
-      '@babel/runtime': 7.17.2
+      '@babel/runtime': 7.29.20
       hyphenate-style-name: 1.0.4
       jss: 10.9.0
     dev: false
@@ -7452,21 +7432,21 @@ packages:
   /jss-plugin-default-unit/10.9.0:
     resolution: {integrity: sha512-7Ju4Q9wJ/MZPsxfu4T84mzdn7pLHWeqoGd/D8O3eDNNJ93Xc8PxnLmV8s8ZPNRYkLdxZqKtm1nPQ0BM4JRlq2w==}
     dependencies:
-      '@babel/runtime': 7.17.2
+      '@babel/runtime': 7.29.20
       jss: 10.9.0
     dev: false
 
   /jss-plugin-global/10.9.0:
     resolution: {integrity: sha512-4G8PHNJ0x6nwAFsEzcuVDiBlyMsj2y3VjmFAx/uHk/R/gzJV+yRHICjT4MKGGu1cJq2hfowFWCyrr/Gg37FbgQ==}
     dependencies:
-      '@babel/runtime': 7.17.2
+      '@babel/runtime': 7.29.20
       jss: 10.9.0
     dev: false
 
   /jss-plugin-nested/10.9.0:
     resolution: {integrity: sha512-2UJnDrfCZpMYcpPYR16oZB7VAC6b/1QLsRiAutOt7wJaaqwCBvNsosLEu/fUyKNQNGdvg2PPJFDO5AX7dwxtoA==}
     dependencies:
-      '@babel/runtime': 7.17.2
+      '@babel/runtime': 7.29.20
       jss: 10.9.0
       tiny-warning: 1.0.3
     dev: false
@@ -7474,14 +7454,14 @@ packages:
   /jss-plugin-props-sort/10.9.0:
     resolution: {integrity: sha512-7A76HI8bzwqrsMOJTWKx/uD5v+U8piLnp5bvru7g/3ZEQOu1+PjHvv7bFdNO3DwNPC9oM0a//KwIJsIcDCjDzw==}
     dependencies:
-      '@babel/runtime': 7.17.2
+      '@babel/runtime': 7.29.20
       jss: 10.9.0
     dev: false
 
   /jss-plugin-rule-value-function/10.9.0:
     resolution: {integrity: sha512-IHJv6YrEf8pRzkY207cPmdbBstBaE+z8pazhPShfz0tZSDtRdQua5jjg6NMz3IbTasVx9FdnmptxPqSWL5tyJg==}
     dependencies:
-      '@babel/runtime': 7.17.2
+      '@babel/runtime': 7.29.20
       jss: 10.9.0
       tiny-warning: 1.0.3
     dev: false
@@ -7489,7 +7469,7 @@ packages:
   /jss-plugin-vendor-prefixer/10.9.0:
     resolution: {integrity: sha512-MbvsaXP7iiVdYVSEoi+blrW+AYnTDvHTW6I6zqi7JcwXdc6I9Kbm234nEblayhF38EftoenbM+5218pidmC5gA==}
     dependencies:
-      '@babel/runtime': 7.17.2
+      '@babel/runtime': 7.29.20
       css-vendor: 2.0.8
       jss: 10.9.0
     dev: false
@@ -7497,8 +7477,8 @@ packages:
   /jss/10.9.0:
     resolution: {integrity: sha512-YpzpreB6kUunQBbrlArlsMpXYyndt9JATbt95tajx0t4MTJJcCJdd4hdNpHmOIDiUJrF/oX5wtVFrS3uofWfGw==}
     dependencies:
-      '@babel/runtime': 7.17.2
-      csstype: 3.0.10
+      '@babel/runtime': 7.29.20
+      csstype: 3.2.4
       is-in-browser: 1.1.3
       tiny-warning: 1.0.3
     dev: false
@@ -9341,7 +9321,7 @@ packages:
       react: '>=16.6.0'
       react-dom: '>=16.6.0'
     dependencies:
-      '@babel/runtime': 7.17.2
+      '@babel/runtime': 7.29.20
       dom-helpers: 5.2.1
       loose-envify: 1.4.0
       prop-types: 15.8.1
@@ -9429,7 +9409,7 @@ packages:
   /regenerator-transform/0.14.5:
     resolution: {integrity: sha512-eOf6vka5IO151Jfsw2NO9WpGX58W6wWmefK3I1zEGr0lOD0u8rwPaNqQL1aRxUaxLeKO3ArNh3VYg1KbaD+FFw==}
     dependencies:
-      '@babel/runtime': 7.17.2
+      '@babel/runtime': 7.29.20
     dev: true
 
   /regex-parser/2.2.11:
@@ -11135,7 +11115,7 @@ packages:
       '@apideck/better-ajv-errors': 0.3.3_ajv@8.10.0
       '@babel/core': 7.29.21
       '@babel/preset-env': 7.16.11_@babel+core@7.29.21
-      '@babel/runtime': 7.17.2
+      '@babel/runtime': 7.29.20
       '@rollup/plugin-babel': 5.3.0_jbdyq6kekngt6g3hkreer3l44e
       '@rollup/plugin-node-resolve': 11.2.1_rollup@2.67.3
       '@rollup/plugin-replace': 2.4.2_rollup@2.67.3
