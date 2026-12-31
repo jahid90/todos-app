@@ -1,13 +1,68 @@
 {
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": [
-    "config:base"
+    "config:recommended"
   ],
   "packageRules": [
     {
-      "matchUpdateTypes": ["minor", "patch"],
+      "matchUpdateTypes": [
+        "minor",
+        "patch"
+      ],
       "matchCurrentVersion": "!/^0/",
       "automerge": true
+    },
+    {
+      "groupName": "MUI ecosystem",
+      "groupSlug": "mui",
+      "matchManagers": [
+        "npm"
+      ],
+      "matchPackageNames": [
+        "@material-ui/**",
+        "@mui/**"
+      ]
+    },
+    {
+      "groupName": "React and Testing Library",
+      "groupSlug": "react-testing-library",
+      "matchManagers": [
+        "npm"
+      ],
+      "matchPackageNames": [
+        "react",
+        "react-dom",
+        "react-scripts",
+        "@types/react",
+        "@types/react-dom",
+        "@testing-library/**"
+      ]
+    },
+    {
+      "groupName": "ESLint ecosystem",
+      "groupSlug": "eslint",
+      "matchManagers": [
+        "npm"
+      ],
+      "matchPackageNames": [
+        "eslint",
+        "/^eslint-/",
+        "@eslint/**",
+        "@typescript-eslint/**"
+      ]
+    },
+    {
+      "groupName": "Gradle and Spring",
+      "groupSlug": "gradle-spring",
+      "matchManagers": [
+        "gradle",
+        "gradle-wrapper"
+      ],
+      "matchPackageNames": [
+        "gradle",
+        "/^org\\.springframework/",
+        "/^io\\.spring\\./"
+      ]
     }
-  ],
-  "updateLockFiles": true
+  ]
 }
